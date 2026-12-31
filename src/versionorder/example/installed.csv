@@ -1,0 +1,11 @@
+system,package,installed,affected,advisory
+RubyGems,rest-client,1.7.0.rc1,>=1.6.10 <1.7.0,GHSA-333g-rpr4-7hxq
+PyPI,apache-airflow,1.10.11rc1,>=0 <1.10.11,GHSA-hhx9-p69v-cx2j
+PyPI,ansible,2.9.23,>=0 <2.9.23rc1,GHSA-2pfh-q76x-gwvm
+PyPI,paramiko,0.1-bulbasaur,>=0 <1.17.6,GHSA-232r-66cg-79px
+Maven,org.apache.tomcat:tomcat,11.0.0,>=11.0.0-M1 <11.0.25,GHSA-h3x4-894j-xpx5
+Maven,io.spinnaker.orca:orca-core,2025.2-14,>=2025.1.6 <2025.2.4,GHSA-8r8j-gfhg-fw38
+NuGet,Csla,8.0.0-R24010305,>=6.0.0 <8.0.0,GHSA-9xhh-3m78-gvgj
+NuGet,Microsoft.OpenApi,2.0.0-preview10,>=2.0.0-preview.11 <2.7.5,GHSA-v5pm-xwqc-g5wc
+Packagist,craftcms/cms,5.0.0,>=5.0.0-RC1 <5.9.0-beta.1,GHSA-v47q-jxvr-p68x
+Packagist,roundcube/roundcubemail,1.7,>=1.7-beta <1.7-rc5,GHSA-46pv-mj2g-93gh

@@ -1,0 +1,157 @@
+{
+ "PyPI": {
+  "packages": 741,
+  "ranges": 4965,
+  "checks": 179960,
+  "affected": 78591,
+  "every method says affected, list says no": 525,
+  "versionorder": {
+   "right": 179222,
+   "missed": 0,
+   "false alarm": 524,
+   "declined": 214
+  },
+  "one rule for all": {
+   "right": 179362,
+   "missed": 72,
+   "false alarm": 526,
+   "declined": 0
+  },
+  "number split": {
+   "right": 177981,
+   "missed": 492,
+   "false alarm": 1052,
+   "declined": 435
+  },
+  "packaging for all": {
+   "right": 179220,
+   "missed": 2,
+   "false alarm": 524,
+   "declined": 214
+  }
+ },
+ "Maven": {
+  "packages": 1517,
+  "ranges": 6592,
+  "checks": 215402,
+  "affected": 86053,
+  "every method says affected, list says no": 14,
+  "versionorder": {
+   "right": 215381,
+   "missed": 6,
+   "false alarm": 15,
+   "declined": 0
+  },
+  "one rule for all": {
+   "right": 215299,
+   "missed": 85,
+   "false alarm": 18,
+   "declined": 0
+  },
+  "number split": {
+   "right": 214121,
+   "missed": 256,
+   "false alarm": 461,
+   "declined": 564
+  },
+  "packaging for all": {
+   "right": 155202,
+   "missed": 23,
+   "false alarm": 17,
+   "declined": 60160
+  }
+ },
+ "RubyGems": {
+  "packages": 222,
+  "ranges": 970,
+  "checks": 33522,
+  "affected": 13449,
+  "every method says affected, list says no": 4,
+  "versionorder": {
+   "right": 33506,
+   "missed": 12,
+   "false alarm": 4,
+   "declined": 0
+  },
+  "one rule for all": {
+   "right": 33504,
+   "missed": 11,
+   "false alarm": 7,
+   "declined": 0
+  },
+  "number split": {
+   "right": 33359,
+   "missed": 40,
+   "false alarm": 101,
+   "declined": 22
+  },
+  "packaging for all": {
+   "right": 33198,
+   "missed": 0,
+   "false alarm": 0,
+   "declined": 324
+  }
+ },
+ "NuGet": {
+  "packages": 330,
+  "ranges": 4273,
+  "checks": 159351,
+  "affected": 70680,
+  "every method says affected, list says no": 31,
+  "versionorder": {
+   "right": 159320,
+   "missed": 0,
+   "false alarm": 31,
+   "declined": 0
+  },
+  "one rule for all": {
+   "right": 159285,
+   "missed": 32,
+   "false alarm": 34,
+   "declined": 0
+  },
+  "number split": {
+   "right": 159093,
+   "missed": 96,
+   "false alarm": 161,
+   "declined": 1
+  },
+  "packaging for all": {
+   "right": 151571,
+   "missed": 22,
+   "false alarm": 4,
+   "declined": 7754
+  }
+ },
+ "Packagist": {
+  "packages": 478,
+  "ranges": 5749,
+  "checks": 217574,
+  "affected": 81267,
+  "every method says affected, list says no": 100,
+  "versionorder": {
+   "right": 216834,
+   "missed": 1,
+   "false alarm": 659,
+   "declined": 80
+  },
+  "one rule for all": {
+   "right": 217402,
+   "missed": 63,
+   "false alarm": 109,
+   "declined": 0
+  },
+  "number split": {
+   "right": 128887,
+   "missed": 54,
+   "false alarm": 495,
+   "declined": 88138
+  },
+  "packaging for all": {
+   "right": 186691,
+   "missed": 63,
+   "false alarm": 105,
+   "declined": 30715
+  }
+ }
+}

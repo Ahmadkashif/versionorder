@@ -1,0 +1,22 @@
+[project]
+name = "versionorder"
+version = "0.1.0"
+description = "Check whether an installed version is affected, by each package system's own version rules"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+versionorder = "versionorder.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+study = ["packaging>=24"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/versionorder"]

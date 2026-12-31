@@ -1,0 +1,270 @@
+{
+ "part": "two",
+ "lines": 700,
+ "systems": {
+  "semver": {
+   "lines": 49,
+   "versionorder": {
+    "right": 49,
+    "declined": 0
+   },
+   "disagreements": [],
+   "declined_lines": [],
+   "one rule for all": {
+    "right": 40,
+    "declined": 0
+   },
+   "number split": {
+    "right": 23,
+    "declined": 19
+   },
+   "packaging for all": {
+    "right": 31,
+    "declined": 14
+   }
+  },
+  "pypi": {
+   "lines": 23,
+   "versionorder": {
+    "right": 16,
+    "declined": 7
+   },
+   "disagreements": [],
+   "declined_lines": [
+    "0.9-eevee < 0.9-fearow",
+    "0.9-fearow < 0.9-gyarados",
+    "0.9-gyarados < 0.9-horsea",
+    "0.9-horsea < 0.9-ivysaur",
+    "0.9-ivysaur < 1.0",
+    "-class.-jw.util.version.version-pre < 1.0",
+    "-class.-jw.util.version.version-preview < 1.0"
+   ],
+   "one rule for all": {
+    "right": 20,
+    "declined": 0
+   },
+   "number split": {
+    "right": 18,
+    "declined": 3
+   },
+   "packaging for all": {
+    "right": 16,
+    "declined": 7
+   }
+  },
+  "maven": {
+   "lines": 56,
+   "versionorder": {
+    "right": 56,
+    "declined": 0
+   },
+   "disagreements": [],
+   "declined_lines": [],
+   "one rule for all": {
+    "right": 25,
+    "declined": 0
+   },
+   "number split": {
+    "right": 21,
+    "declined": 9
+   },
+   "packaging for all": {
+    "right": 25,
+    "declined": 27
+   }
+  },
+  "rubygems": {
+   "lines": 15,
+   "versionorder": {
+    "right": 15,
+    "declined": 0
+   },
+   "disagreements": [],
+   "declined_lines": [],
+   "one rule for all": {
+    "right": 13,
+    "declined": 0
+   },
+   "number split": {
+    "right": 13,
+    "declined": 0
+   },
+   "packaging for all": {
+    "right": 12,
+    "declined": 3
+   }
+  },
+  "nuget": {
+   "lines": 14,
+   "versionorder": {
+    "right": 14,
+    "declined": 0
+   },
+   "disagreements": [],
+   "declined_lines": [],
+   "one rule for all": {
+    "right": 13,
+    "declined": 0
+   },
+   "number split": {
+    "right": 10,
+    "declined": 1
+   },
+   "packaging for all": {
+    "right": 13,
+    "declined": 1
+   }
+  },
+  "packagist": {
+   "lines": 53,
+   "versionorder": {
+    "right": 47,
+    "declined": 6
+   },
+   "disagreements": [],
+   "declined_lines": [
+    "4.3-2RC1 < 4.3-2RC2",
+    "4.3-2RC2 > 4.3-2beta5",
+    "dev-foo < 1.26.0",
+    "1.26.0 > dev-foo",
+    "1.2.3.#.1 > 1.2.3",
+    "1.2.3.#.beta < 1.2.3"
+   ],
+   "one rule for all": {
+    "right": 51,
+    "declined": 0
+   },
+   "number split": {
+    "right": 35,
+    "declined": 8
+   },
+   "packaging for all": {
+    "right": 37,
+    "declined": 16
+   }
+  },
+  "cran": {
+   "lines": 11,
+   "versionorder": {
+    "right": 11,
+    "declined": 0
+   },
+   "disagreements": [],
+   "declined_lines": [],
+   "one rule for all": {
+    "right": 10,
+    "declined": 0
+   },
+   "number split": {
+    "right": 11,
+    "declined": 0
+   },
+   "packaging for all": {
+    "right": 9,
+    "declined": 0
+   }
+  },
+  "debian": {
+   "lines": 12,
+   "versionorder": {
+    "right": 12,
+    "declined": 0
+   },
+   "disagreements": [],
+   "declined_lines": [],
+   "one rule for all": {
+    "right": 8,
+    "declined": 0
+   },
+   "number split": {
+    "right": 7,
+    "declined": 3
+   },
+   "packaging for all": {
+    "right": 3,
+    "declined": 8
+   }
+  },
+  "rpm": {
+   "lines": 73,
+   "versionorder": {
+    "right": 73,
+    "declined": 0
+   },
+   "disagreements": [],
+   "declined_lines": [],
+   "one rule for all": {
+    "right": 64,
+    "declined": 0
+   },
+   "number split": {
+    "right": 61,
+    "declined": 6
+   },
+   "packaging for all": {
+    "right": 13,
+    "declined": 60
+   }
+  },
+  "alpine": {
+   "lines": 394,
+   "versionorder": {
+    "right": 374,
+    "declined": 20
+   },
+   "disagreements": [],
+   "declined_lines": [
+    "1-r = 1-r0",
+    "0..1..0 < 0..1..1",
+    "0...1...0r1 < 0...1...0r2",
+    "0..8 > 0...8",
+    "0.8.21.r2 > 0.8.21.r1",
+    "10.2.24.r0 > 10.2.22.r0",
+    "1.2.0A < 1.2.0d",
+    "1.2.0D < 1.2.0d",
+    "6.6.2p1 > 6.6.2_p1",
+    "6.6.2p1 < 6.6.2p2",
+    "1-r0-1 = 1-r-2",
+    "1-ruff2 = 1-ruff1",
+    "1-ruff2 = 1--ruff1",
+    "1.2_svn1 > 1.2_csv2",
+    "1.2_cvs1 > 1.2_blah",
+    ".1 < 1",
+    "1 > .1",
+    "a < b",
+    "c > b",
+    "1.0 < 1.0bc"
+   ],
+   "one rule for all": {
+    "right": 383,
+    "declined": 0
+   },
+   "number split": {
+    "right": 380,
+    "declined": 2
+   },
+   "packaging for all": {
+    "right": 352,
+    "declined": 39
+   }
+  }
+ },
+ "total": {
+  "versionorder": {
+   "right": 667,
+   "declined": 33
+  },
+  "one rule for all": {
+   "right": 627,
+   "declined": 0
+  },
+  "number split": {
+   "right": 579,
+   "declined": 51
+  },
+  "packaging for all": {
+   "right": 511,
+   "declined": 175
+  }
+ }
+}
