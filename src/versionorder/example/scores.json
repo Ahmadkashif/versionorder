@@ -1,0 +1,281 @@
+{
+ "tests": {
+  "lines": 700,
+  "total": {
+   "versionorder": {
+    "right": 667,
+    "declined": 33
+   },
+   "one rule for all": {
+    "right": 627,
+    "declined": 0
+   },
+   "number split": {
+    "right": 579,
+    "declined": 51
+   },
+   "packaging for all": {
+    "right": 511,
+    "declined": 175
+   }
+  },
+  "systems": {
+   "semver": {
+    "versionorder": {
+     "right": 49,
+     "declined": 0
+    },
+    "one rule for all": {
+     "right": 40,
+     "declined": 0
+    },
+    "number split": {
+     "right": 23,
+     "declined": 19
+    },
+    "packaging for all": {
+     "right": 31,
+     "declined": 14
+    },
+    "lines": 49
+   },
+   "pypi": {
+    "versionorder": {
+     "right": 16,
+     "declined": 7
+    },
+    "one rule for all": {
+     "right": 20,
+     "declined": 0
+    },
+    "number split": {
+     "right": 18,
+     "declined": 3
+    },
+    "packaging for all": {
+     "right": 16,
+     "declined": 7
+    },
+    "lines": 23
+   },
+   "maven": {
+    "versionorder": {
+     "right": 56,
+     "declined": 0
+    },
+    "one rule for all": {
+     "right": 25,
+     "declined": 0
+    },
+    "number split": {
+     "right": 21,
+     "declined": 9
+    },
+    "packaging for all": {
+     "right": 25,
+     "declined": 27
+    },
+    "lines": 56
+   },
+   "rubygems": {
+    "versionorder": {
+     "right": 15,
+     "declined": 0
+    },
+    "one rule for all": {
+     "right": 13,
+     "declined": 0
+    },
+    "number split": {
+     "right": 13,
+     "declined": 0
+    },
+    "packaging for all": {
+     "right": 12,
+     "declined": 3
+    },
+    "lines": 15
+   },
+   "nuget": {
+    "versionorder": {
+     "right": 14,
+     "declined": 0
+    },
+    "one rule for all": {
+     "right": 13,
+     "declined": 0
+    },
+    "number split": {
+     "right": 10,
+     "declined": 1
+    },
+    "packaging for all": {
+     "right": 13,
+     "declined": 1
+    },
+    "lines": 14
+   },
+   "packagist": {
+    "versionorder": {
+     "right": 47,
+     "declined": 6
+    },
+    "one rule for all": {
+     "right": 51,
+     "declined": 0
+    },
+    "number split": {
+     "right": 35,
+     "declined": 8
+    },
+    "packaging for all": {
+     "right": 37,
+     "declined": 16
+    },
+    "lines": 53
+   },
+   "cran": {
+    "versionorder": {
+     "right": 11,
+     "declined": 0
+    },
+    "one rule for all": {
+     "right": 10,
+     "declined": 0
+    },
+    "number split": {
+     "right": 11,
+     "declined": 0
+    },
+    "packaging for all": {
+     "right": 9,
+     "declined": 0
+    },
+    "lines": 11
+   },
+   "debian": {
+    "versionorder": {
+     "right": 12,
+     "declined": 0
+    },
+    "one rule for all": {
+     "right": 8,
+     "declined": 0
+    },
+    "number split": {
+     "right": 7,
+     "declined": 3
+    },
+    "packaging for all": {
+     "right": 3,
+     "declined": 8
+    },
+    "lines": 12
+   },
+   "rpm": {
+    "versionorder": {
+     "right": 73,
+     "declined": 0
+    },
+    "one rule for all": {
+     "right": 64,
+     "declined": 0
+    },
+    "number split": {
+     "right": 61,
+     "declined": 6
+    },
+    "packaging for all": {
+     "right": 13,
+     "declined": 60
+    },
+    "lines": 73
+   },
+   "alpine": {
+    "versionorder": {
+     "right": 374,
+     "declined": 20
+    },
+    "one rule for all": {
+     "right": 383,
+     "declined": 0
+    },
+    "number split": {
+     "right": 380,
+     "declined": 2
+    },
+    "packaging for all": {
+     "right": 352,
+     "declined": 39
+    },
+    "lines": 394
+   }
+  }
+ },
+ "advisories": {
+  "all": {
+   "packages": 3288,
+   "ranges": 22549,
+   "checks": 805809,
+   "affected": 330040,
+   "every method says affected, list says no": 674
+  },
+  "versionorder": {
+   "right": 804263,
+   "missed": 19,
+   "false alarm": 1233,
+   "declined": 294
+  },
+  "one rule for all": {
+   "right": 804852,
+   "missed": 263,
+   "false alarm": 694,
+   "declined": 0
+  },
+  "number split": {
+   "right": 713441,
+   "missed": 938,
+   "false alarm": 2270,
+   "declined": 89160
+  },
+  "packaging for all": {
+   "right": 705882,
+   "missed": 110,
+   "false alarm": 650,
+   "declined": 99167
+  }
+ },
+ "advisories_first": {
+  "all": {
+   "packages": 3288,
+   "ranges": 22549,
+   "checks": 805809,
+   "affected": 330040,
+   "every method says affected, list says no": 668
+  },
+  "versionorder": {
+   "right": 804270,
+   "missed": 19,
+   "false alarm": 1226,
+   "declined": 294
+  },
+  "one rule for all": {
+   "right": 804852,
+   "missed": 263,
+   "false alarm": 694,
+   "declined": 0
+  },
+  "number split": {
+   "right": 713441,
+   "missed": 938,
+   "false alarm": 2270,
+   "declined": 89160
+  },
+  "packaging for all": {
+   "right": 705882,
+   "missed": 110,
+   "false alarm": 650,
+   "declined": 99167
+  }
+ }
+}
